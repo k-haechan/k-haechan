@@ -13,9 +13,9 @@
 
 | Layer | Tools |
 |---|---|
-| **Coding & Agents** | ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white) ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square) ![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=flat-square) |
-| **Agent Workspace** | ![Orca](https://img.shields.io/badge/Orca-0F172A?style=flat-square) ![Aside](https://img.shields.io/badge/Aside-334155?style=flat-square) |
-| **Research & Learning** | ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![NotebookLM](https://img.shields.io/badge/NotebookLM-1A73E8?style=flat-square&logo=notebooklm&logoColor=white) |
+| **Coding & Agents** | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/claude-dark.svg" /><img src="./assets/icons/claude-light.svg" alt="Claude" title="Claude" width="48" height="48" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/chatgpt-dark.svg" /><img src="./assets/icons/chatgpt-light.svg" alt="ChatGPT" title="ChatGPT" width="48" height="48" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/antigravity-dark.svg" /><img src="./assets/icons/antigravity-light.svg" alt="Antigravity" title="Antigravity" width="48" height="48" /></picture> |
+| **Agent Workspace** | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/orca-dark.svg" /><img src="./assets/icons/orca-light.svg" alt="Orca" title="Orca" width="48" height="48" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/aside-dark.svg" /><img src="./assets/icons/aside-light.svg" alt="Aside" title="Aside" width="48" height="48" /></picture> |
+| **Research & Learning** | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/gemini-dark.svg" /><img src="./assets/icons/gemini-light.svg" alt="Gemini" title="Gemini" width="48" height="48" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/notebooklm-dark.svg" /><img src="./assets/icons/notebooklm-light.svg" alt="NotebookLM" title="NotebookLM" width="48" height="48" /></picture> |
 | **Methodology** | `Spec-Driven Development` · `superpowers` · `gstack` · `bmad` |
 
 **Languages & Backend**
@@ -29,11 +29,9 @@
 **Frontend**
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=react,nextjs&theme=light" alt="Frontend" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/frontend-dark.svg" />
+    <img src="./assets/icons/frontend-light.svg" alt="React, Next.js, TanStack" />
   </picture>
-  &nbsp;
-  <img src="https://img.shields.io/badge/TanStack-FF4154?style=flat-square&logo=tanstack&logoColor=white" alt="TanStack" />
 </p>
 
 **Data & Infrastructure**

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 256 256" fill="none">
+  <title>Aside</title>
+  <rect width="256" height="256" rx="60" fill="#242938"/>
+  <g transform="translate(38.40, 38.40) scale(5.6000)"><path d="M 6 4 H 26 A 4 4 0 0 1 30 8 V 18 A 4 4 0 0 1 26 22 H 15 L 8 28 V 22 H 6 A 4 4 0 0 1 2 18 V 8 A 4 4 0 0 1 6 4 Z" fill="none" stroke="#4ECDC4" stroke-width="2.2" stroke-linejoin="round"/><g fill="#4ECDC4"><circle cx="10.5" cy="13" r="1.7"/><circle cx="16" cy="13" r="1.7"/><circle cx="21.5" cy="13" r="1.7"/></g></g>
+</svg>
