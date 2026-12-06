@@ -181,10 +181,10 @@ AI 퍼스널컬러 진단으로 꾸미기 아이템을 추천하는 커머스·�
 <div align="center">
 
 <a href="https://github.com/k-haechan">
-  <img src="https://github-readme-stats.vercel.app/api?username=k-haechan&show_icons=true&theme=radical" alt="GitHub Stats" height="180" />
+  <img src="https://raw.githubusercontent.com/k-haechan/k-haechan/stats/stats.svg" alt="GitHub Stats" height="180" />
 </a>
 <a href="https://github.com/k-haechan">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=k-haechan&layout=compact&theme=radical" alt="Top Languages" height="180" />
+  <img src="https://raw.githubusercontent.com/k-haechan/k-haechan/stats/top-langs.svg" alt="Top Languages" height="180" />
 </a>
 
 <br/>
