@@ -17,21 +17,39 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
-      - name: Generate GitHub Stats card
+      - name: Generate GitHub Stats card (light)
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=k-haechan&show_icons=true&theme=radical
-          path: dist/stats.svg
+          options: username=k-haechan&show_icons=true&theme=light_github
+          path: dist/stats-light.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
-      - name: Generate Top Languages card
+      - name: Generate GitHub Stats card (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=k-haechan&show_icons=true&theme=dark_github
+          path: dist/stats-dark.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate Top Languages card (light)
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=k-haechan&layout=compact&theme=radical
-          path: dist/top-langs.svg
+          options: username=k-haechan&layout=compact&theme=light_github
+          path: dist/top-langs-light.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+          fail_on_error: true
+
+      - name: Generate Top Languages card (dark)
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=k-haechan&layout=compact&theme=dark_github
+          path: dist/top-langs-dark.svg
           token: ${{ secrets.GITHUB_TOKEN }}
           fail_on_error: true
 
