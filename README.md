@@ -15,7 +15,6 @@
 &nbsp;&nbsp;&nbsp;&nbsp;· superpowers / gstack / bmad — Skill 프레임워크 분석
 
 <p>
-  <a href="https://cheer-for-your-life.tistory.com/" target="_blank"><img src="https://img.shields.io/badge/Blog-FF5722?style=for-the-badge&logo=blogger&logoColor=white" alt="Blog"></a>
   <a href="mailto:gibbm1127@naver.com"><img src="https://img.shields.io/badge/Email-03C75A?style=for-the-badge&logo=naver&logoColor=white" alt="Email"></a>
   <a href="https://solved.ac/gocks0203" target="_blank"><img src="https://mazassumnida.wtf/api/v2/generate_badge?boj=gocks0203" alt="Solved.ac"></a>
   <img src="https://komarev.com/ghpvc/?username=k-haechan&style=for-the-badge&color=blueviolet" alt="Profile Views"/>
@@ -167,6 +166,21 @@ AI 퍼스널컬러 진단으로 꾸미기 아이템을 추천하는 커머스·�
     </td>
   </tr>
   <tr>
+    <td align="center"><b>🤖 AI Tools</b></td>
+    <td>
+      <sub><b>Coding &amp; Agents</b></sub><br>
+      <img src="https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white" alt="Claude"/>
+      <img src="https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square" alt="ChatGPT"/>
+      <img src="https://img.shields.io/badge/Antigravity-4285F4?style=flat-square" alt="Antigravity"/><br>
+      <sub><b>Agent Workspace</b></sub><br>
+      <img src="https://img.shields.io/badge/Orca-0F172A?style=flat-square" alt="Orca"/>
+      <img src="https://img.shields.io/badge/Aside-334155?style=flat-square" alt="Aside"/><br>
+      <sub><b>Research &amp; Learning</b></sub><br>
+      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
+      <img src="https://img.shields.io/badge/NotebookLM-1A73E8?style=flat-square&logo=notebooklm&logoColor=white" alt="NotebookLM"/>
+    </td>
+  </tr>
+  <tr>
     <td align="center"><b>🌱 Currently<br>Exploring</b></td>
     <td>
       <code>Claude Code</code> · <code>superpowers</code> · <code>gstack</code> · <code>bmad</code><br>
@@ -246,7 +260,6 @@ AI 퍼스널컬러 진단으로 꾸미기 아이템을 추천하는 커머스·�
 <p>
   <a href="mailto:gibbm1127@naver.com"><img src="https://img.shields.io/badge/Email-gibbm1127@naver.com-03C75A?style=for-the-badge&logo=naver&logoColor=white" alt="Email"></a>
   <a href="https://github.com/k-haechan"><img src="https://img.shields.io/badge/GitHub-@k--haechan-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
-  <a href="https://cheer-for-your-life.tistory.com/"><img src="https://img.shields.io/badge/Blog-cheer--for--your--life-FF5722?style=for-the-badge&logo=blogger&logoColor=white" alt="Blog"></a>
   <a href="https://k-haechan.github.io/"><img src="https://img.shields.io/badge/Portfolio-k--haechan.github.io-4CAF50?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
 </p>
 
