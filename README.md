@@ -11,12 +11,7 @@
 
 **AI · Coding & Agents**
 <p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/claude-dark.svg" /><img src="./assets/icons/claude-light.svg" alt="Claude" title="Claude" width="48" height="48" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/chatgpt-dark.svg" /><img src="./assets/icons/chatgpt-light.svg" alt="ChatGPT" title="ChatGPT" width="48" height="48" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/antigravity-dark.svg" /><img src="./assets/icons/antigravity-light.svg" alt="Antigravity" title="Antigravity" width="48" height="48" /></picture>
-</p>
-
-**AI · Agent Workspace**
-<p>
-  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/orca-dark.svg" /><img src="./assets/icons/orca-light.svg" alt="Orca" title="Orca" width="48" height="48" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/aside-dark.svg" /><img src="./assets/icons/aside-light.svg" alt="Aside" title="Aside" width="48" height="48" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/claude-dark.svg" /><img src="./assets/icons/claude-light.svg" alt="Claude" title="Claude" width="48" height="48" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/chatgpt-dark.svg" /><img src="./assets/icons/chatgpt-light.svg" alt="ChatGPT" title="ChatGPT" width="48" height="48" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/antigravity-dark.svg" /><img src="./assets/icons/antigravity-light.svg" alt="Antigravity" title="Antigravity" width="48" height="48" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/orca-dark.svg" /><img src="./assets/icons/orca-light.svg" alt="Orca" title="Orca" width="48" height="48" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/aside-dark.svg" /><img src="./assets/icons/aside-light.svg" alt="Aside Browser" title="Aside Browser" width="48" height="48" /></picture>
 </p>
 
 **AI · Research & Learning**
@@ -40,11 +35,19 @@
   </picture>
 </p>
 
-**Data & Infrastructure**
+**Data**
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql%2Cpostgres%2Credis%2Ckafka%2Caws%2Cdocker%2Cterraform%2Cgithubactions&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,kafka,aws,docker,terraform,githubactions&theme=light" alt="Data & Infrastructure" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql%2Cpostgres%2Credis%2Ckafka&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,kafka&theme=light" alt="Data" />
+  </picture>
+</p>
+
+**Infrastructure**
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws%2Cdocker%2Cterraform%2Cgithubactions&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=aws,docker,terraform,githubactions&theme=light" alt="Infrastructure" />
   </picture>
 </p>
 
