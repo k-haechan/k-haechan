@@ -12,16 +12,16 @@
 **Languages & Backend**
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,py,cpp,go,fastapi&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=java,spring,py,cpp,go,fastapi&theme=light" alt="Languages & Backend" height="44" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cpy%2Ccpp%2Cgo%2Cfastapi&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=java,spring,py,cpp,go,fastapi&theme=light" alt="Languages & Backend" />
   </picture>
 </p>
 
 **Data & Infrastructure**
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql,postgres,redis,kafka,aws,docker,terraform,githubactions&theme=dark" />
-    <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,kafka,aws,docker,terraform,githubactions&theme=light" alt="Data & Infrastructure" height="44" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql%2Cpostgres%2Credis%2Ckafka%2Caws%2Cdocker%2Cterraform%2Cgithubactions&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,kafka,aws,docker,terraform,githubactions&theme=light" alt="Data & Infrastructure" />
   </picture>
 </p>
 
