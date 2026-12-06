@@ -9,12 +9,31 @@
 
 ## Tech Stack
 
+**AI Workflow**
+
+| Layer | Tools |
+|---|---|
+| **Coding & Agents** | ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white) ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square) ![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=flat-square) |
+| **Agent Workspace** | ![Orca](https://img.shields.io/badge/Orca-0F172A?style=flat-square) ![Aside](https://img.shields.io/badge/Aside-334155?style=flat-square) |
+| **Research & Learning** | ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![NotebookLM](https://img.shields.io/badge/NotebookLM-1A73E8?style=flat-square&logo=notebooklm&logoColor=white) |
+| **Methodology** | `Spec-Driven Development` · `superpowers` · `gstack` · `bmad` |
+
 **Languages & Backend**
 <p>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cpy%2Ccpp%2Cgo%2Cfastapi&theme=dark" />
     <img src="https://skillicons.dev/icons?i=java,spring,py,cpp,go,fastapi&theme=light" alt="Languages & Backend" />
   </picture>
+</p>
+
+**Frontend**
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react%2Cnextjs&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=react,nextjs&theme=light" alt="Frontend" />
+  </picture>
+  &nbsp;
+  <img src="https://img.shields.io/badge/TanStack-FF4154?style=flat-square&logo=tanstack&logoColor=white" alt="TanStack" />
 </p>
 
 **Data & Infrastructure**
@@ -24,17 +43,6 @@
     <img src="https://skillicons.dev/icons?i=mysql,postgres,redis,kafka,aws,docker,terraform,githubactions&theme=light" alt="Data & Infrastructure" />
   </picture>
 </p>
-
----
-
-## AI Workflow
-
-| Layer | Tools |
-|---|---|
-| **Coding & Agents** | ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white) ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square) ![Antigravity](https://img.shields.io/badge/Antigravity-4285F4?style=flat-square) |
-| **Agent Workspace** | ![Orca](https://img.shields.io/badge/Orca-0F172A?style=flat-square) ![Aside](https://img.shields.io/badge/Aside-334155?style=flat-square) |
-| **Research & Learning** | ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![NotebookLM](https://img.shields.io/badge/NotebookLM-1A73E8?style=flat-square&logo=notebooklm&logoColor=white) |
-| **Methodology** | `Spec-Driven Development` · `superpowers` · `gstack` · `bmad` |
 
 ---
 
