@@ -9,14 +9,20 @@
 
 ## Tech Stack
 
-**AI Workflow**
+**AI · Coding & Agents**
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/claude-dark.svg" /><img src="./assets/icons/claude-light.svg" alt="Claude" title="Claude" width="48" height="48" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/chatgpt-dark.svg" /><img src="./assets/icons/chatgpt-light.svg" alt="ChatGPT" title="ChatGPT" width="48" height="48" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/antigravity-dark.svg" /><img src="./assets/icons/antigravity-light.svg" alt="Antigravity" title="Antigravity" width="48" height="48" /></picture>
+</p>
 
-| Layer | Tools |
-|---|---|
-| **Coding & Agents** | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/claude-dark.svg" /><img src="./assets/icons/claude-light.svg" alt="Claude" title="Claude" width="48" height="48" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/chatgpt-dark.svg" /><img src="./assets/icons/chatgpt-light.svg" alt="ChatGPT" title="ChatGPT" width="48" height="48" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/antigravity-dark.svg" /><img src="./assets/icons/antigravity-light.svg" alt="Antigravity" title="Antigravity" width="48" height="48" /></picture> |
-| **Agent Workspace** | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/orca-dark.svg" /><img src="./assets/icons/orca-light.svg" alt="Orca" title="Orca" width="48" height="48" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/aside-dark.svg" /><img src="./assets/icons/aside-light.svg" alt="Aside" title="Aside" width="48" height="48" /></picture> |
-| **Research & Learning** | <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/gemini-dark.svg" /><img src="./assets/icons/gemini-light.svg" alt="Gemini" title="Gemini" width="48" height="48" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/notebooklm-dark.svg" /><img src="./assets/icons/notebooklm-light.svg" alt="NotebookLM" title="NotebookLM" width="48" height="48" /></picture> |
-| **Methodology** | `Spec-Driven Development` · `superpowers` · `gstack` · `bmad` |
+**AI · Agent Workspace**
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/orca-dark.svg" /><img src="./assets/icons/orca-light.svg" alt="Orca" title="Orca" width="48" height="48" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/aside-dark.svg" /><img src="./assets/icons/aside-light.svg" alt="Aside" title="Aside" width="48" height="48" /></picture>
+</p>
+
+**AI · Research & Learning**
+<p>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/gemini-dark.svg" /><img src="./assets/icons/gemini-light.svg" alt="Gemini" title="Gemini" width="48" height="48" /></picture>&nbsp;<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/icons/notebooklm-dark.svg" /><img src="./assets/icons/notebooklm-light.svg" alt="NotebookLM" title="NotebookLM" width="48" height="48" /></picture>
+</p>
 
 **Languages & Backend**
 <p>
